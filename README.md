@@ -1,4 +1,4 @@
-# Hi there, I'm Kakon Barman 👋 👨‍💻
+# Hi there, I'm Kakon Barman 👨‍💻
 
 > *"All I do in my life is like a program. I like to compare everything to the program."*
 
